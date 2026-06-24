@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Airpods Pro",
+    "price": 3000,
+    "category": "Accessories",
+    "image": "assets/Accessories/airpod1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Laptop Stand",
+    "price": 3500,
+    "category": "Accessories",
+    "image": "assets/Accessories/laptopstand.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "price": 1500,
+    "category": "Accessories",
+    "image": "assets/Accessories/mechanicalkeyboard.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Wireless Mouse",
+    "price": 1000,
+    "category": "Accessories",
+    "image": "assets/Accessories/mouse.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Webcam HD",
+    "price": 10000,
+    "category": "Accessories",
+    "image": "assets/Accessories/webcam.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Premium Headphones",
+    "price": 8000,
+    "category": "Headphones",
+    "image": "assets/Headphones/Headphone1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Wireless Headphones",
+    "price": 7500,
+    "category": "Headphones",
+    "image": "assets/Headphones/Headphone2.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Studio Headphones",
+    "price": 9000,
+    "category": "Headphones",
+    "image": "assets/Headphones/Headphone3.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Sport Headphones",
+    "price": 12000,
+    "category": "Headphones",
+    "image": "assets/Headphones/Headphone4.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Noise Canceling",
+    "price": 15000,
+    "category": "Headphones",
+    "image": "assets/Headphones/Headphone5.jpg"
+  },
+  {
+    "id": 11,
+    "name": "MacBook Pro",
+    "price": 364000,
+    "category": "Laptops",
+    "image": "assets/Laptops/Laptop1.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Dell XPS 13",
+    "price": 280000,
+    "category": "Laptops",
+    "image": "assets/Laptops/Laptop2.jpg"
+  },
+  {
+    "id": 13,
+    "name": "ASUS Gaming Laptop",
+    "price": 420000,
+    "category": "Laptops",
+    "image": "assets/Laptops/Laptop3.jpg"
+  },
+  {
+    "id": 14,
+    "name": "HP Pavilion",
+    "price": 196000,
+    "category": "Laptops",
+    "image": "assets/Laptops/Laptop4.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Lenovo ThinkPad",
+    "price": 252000,
+    "category": "Laptops",
+    "image": "assets/Laptops/Laptop5.jpg"
+  },
+  {
+    "id": 16,
+    "name": "iPhone 15 Pro",
+    "price": 251720,
+    "category": "Smartphones",
+    "image": "assets/Smartphones/Smartphone1.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Samsung Galaxy S24",
+    "price": 252000,
+    "category": "Smartphones",
+    "image": "assets/Smartphones/Smartphone2.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Google Pixel 8",
+    "price": 224000,
+    "category": "Smartphones",
+    "image": "assets/Smartphones/Smartphone3.jpg"
+  },
+  {
+    "id": 19,
+    "name": "OnePlus 12",
+    "price": 210000,
+    "category": "Smartphones",
+    "image": "assets/Smartphones/Smartphone4.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Xiaomi 14 Ultra",
+    "price": 238000,
+    "category": "Smartphones",
+    "image": "assets/Smartphones/Smartphone5.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Apple Watch Series 9",
+    "price": 112000,
+    "category": "Smartwatches",
+    "image": "assets/Smartwatches/Smartwatch1.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Samsung Galaxy Watch",
+    "price": 83000,
+    "category": "Smartwatches",
+    "image": "assets/Smartwatches/smartwatch2.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Garmin Forerunner",
+    "price": 98000,
+    "category": "Smartwatches",
+    "image": "assets/Smartwatches/smartwatch3.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Fitbit Sense",
+    "price": 70000,
+    "category": "Smartwatches",
+    "image": "assets/Smartwatches/Smartwatch4.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Fossil Smartwatch",
+    "price": 78400,
+    "category": "Smartwatches",
+    "image": "assets/Smartwatches/smartwatch5.jpg"
+  },
+  {
+    "id": 26,
+    "name": "iPad Pro 12.9",
+    "price": 307720,
+    "category": "Tablets",
+    "image": "assets/Tablets/Tablet1.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Samsung Galaxy Tab",
+    "price": 181000,
+    "category": "Tablets",
+    "image": "assets/Tablets/Tablet2.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Microsoft Surface",
+    "price": 224000,
+    "category": "Tablets",
+    "image": "assets/Tablets/Tablet3.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Lenovo Tab P12",
+    "price": 156800,
+    "category": "Tablets",
+    "image": "assets/Tablets/Tablet4.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Amazon Fire Max",
+    "price": 140000,
+    "category": "Tablets",
+    "image": "assets/Tablets/Tablet5.jpg"
+  }
+]
